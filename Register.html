@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สมัครสมาชิก - Nike</title>
+</head>
+
+<body>
+  <h1>เอาล่ะ มานำคุณไปสู่การเป็น Nike Member กันเถอะ</h1>
+  <p>
+    เราได้ส่งรหัสไปยัง<br>
+    <b>Username@gmail.com </a>
+  </p>
+
+  <form id="registerForm">
+    <label for="code"><b>รหัส *</b></label><br>
+    <input type="text" id="code" name="code" required><br>
+    ส่งรหัสอีกครั้งใน ... วินาที<br><br>
+
+    <label for="firstname"><b>ชื่อ *</b></label><br>
+    <input type="text" id="firstname" name="firstname" required><br><br>
+
+    <label for="lastname"><b>นามสกุล *</b></label><br>
+    <input type="text" id="lastname" name="lastname" required><br><br>
+
+    <label for="shopping"><b>รูปแบบการเลือกซื้อสินค้า *</b></label><br>
+    <select id="shopping" name="shopping" required>
+      <option value="">-- เลือกรูปแบบ --</option>
+      <option value="men">บุรุษ</option>
+      <option value="women">สตรี</option>
+    </select><br><br>
+
+    <label for="day"><b>วันเกิด *</b></label><br>
+    <input type="number" id="day" name="day" placeholder="วัน" min="1" max="31" required>
+    <input type="number" id="month" name="month" placeholder="เดือน" min="1" max="12" required>
+    <input type="number" id="year" name="year" placeholder="ปี" min="1900" max="2026" required><br>
+    รับ Nike Member Reward ในวันเกิดของคุณ<br><br>
+
+    <input type="checkbox" id="news" name="news">
+    <label for="news">ลงทะเบียนรับอีเมลเพื่อติดตามข่าวสารล่าสุดจาก Nike ทั้งสินค้า ข้อเสนอ และสิทธิประโยชน์ในการเป็น Member ของคุณ</label><br><br>
+
+    <input type="checkbox" id="terms" name="terms" required>
+    <label for="terms">ฉันยอมรับนโยบายความเป็นส่วนตัวและข้อกำหนดการใช้ของ Nike</label><br><br>
+
+    <button type="submit">สร้างบัญชี</button>
+  </form>
+</body>
+
+</html>
